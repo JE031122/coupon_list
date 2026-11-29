@@ -4,6 +4,8 @@ import json
 # 形式: {"表示名": {"keys": [表記ゆれ], "url": "購入先URL（空欄""ならリンク非表示）"}, ...}
 
 BRANDS_PATH = "brands.json"
+# admin.html の「辞書用の下書き」が keys に入れる仮の文字。書き換え忘れを見つけるために使う。
+PLACEHOLDER_MARK = "★"
 
 
 def load_brands(path: str = BRANDS_PATH) -> dict:
@@ -23,6 +25,9 @@ def load_brands(path: str = BRANDS_PATH) -> dict:
         keys = info.get("keys")
         if not isinstance(keys, list) or not all(isinstance(k, str) and k for k in keys):
             raise ValueError(f"{path}: 「{name}」の keys は空でない文字列のリストである必要があります")
+        if any(PLACEHOLDER_MARK in k for k in keys):
+            raise ValueError(f"{path}: 「{name}」の keys に仮の文字（{PLACEHOLDER_MARK}）が残っています。"
+                             "概要欄での実際の表記ゆれに書き換えてください")
         if not isinstance(info.get("url"), str):
             raise ValueError(f"{path}: 「{name}」の url は文字列である必要があります（無ければ \"\"）")
     return brands

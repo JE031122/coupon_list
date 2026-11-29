@@ -44,7 +44,7 @@ HTML 生成ロジックだけを変えた場合は `build_site.py` だけを実�
 
 ## 管理ページ（`admin.html`）
 
-`data.json` を読んで、ブランド未確定のコードなどを一覧表示し、補正内容を外部の Cloudflare Worker（`coupon-overrides-api.jayendoh.workers.dev`、このリポジトリには無い）の `/overrides` に `X-Admin-Secret` ヘッダー付きで POST する。補正がサイトに反映されるのは次回の自動更新の後。辞書に未登録のブランドについては、辞書に貼り付ける行を生成する機能もある（※まだ旧形式の Python 辞書の行を出力し、説明文も `update_coupons.py` を指したまま。`brands.json` 用への対応は未着手）。`overrides.json` のスキーマや照合ルールを変えるときは、`admin.html` と Worker 側も合わせる必要がある。
+`data.json` を読んで、ブランド未確定のコードなどを一覧表示し、補正内容を外部の Cloudflare Worker（`coupon-overrides-api.jayendoh.workers.dev`、このリポジトリには無い）の `/overrides` に `X-Admin-Secret` ヘッダー付きで POST する。補正がサイトに反映されるのは次回の自動更新の後。辞書に未登録のブランドについては、`brands.json` の末尾（最後の `}` の直前）に貼り付ける行を生成する機能もある。先頭に貼ると判定の優先順位が変わる（`find_brand` は辞書の並び順で最初に当たったブランドを使う）ので、必ず末尾に足す。下書きの keys に入る仮の文字 `★` が残っていると `load_brands()` がエラーにする。`overrides.json` のスキーマや照合ルールを変えるときは、`admin.html` と Worker 側も合わせる必要がある。
 
 ## 作業ルール
 

@@ -105,7 +105,7 @@
     <button class="btn ghost" onclick="genDict()">辞書用の下書きを生成</button>
   </div>
   <div id="dictBox" class="dictbox hidden">
-    <p class="dicthint">下の内容を <code>update_coupons.py</code> の BRANDS 辞書に貼り付けます。貼り付ける前に、各ブランドの <code>"keys"</code>（★の部分）を、概要欄での実際の表記ゆれに書き換えてください。</p>
+    <p class="dicthint">下の内容を <code>brands.json</code> の最後の <code>}</code> のすぐ上に貼り付け、そのすぐ上の行（今の最後のブランド）の末尾に <code>,</code> を足してください。貼り付ける前に、各ブランドの <code>"keys"</code>（★の部分）を、概要欄での実際の表記ゆれに書き換えてください（★が残っていると形式チェックでエラーになります）。貼り付けたら <code>python -c "import brands; print(len(brands.load_brands()))"</code> で形式を確認してください。</p>
     <textarea id="dictText" readonly rows="6"></textarea>
     <button class="btn primary" onclick="copyDict()">下書きをコピー</button>
     <span id="dictCopied" class="copied hidden">コピーしました</span>
@@ -340,15 +340,14 @@ function genDict() {
   var nb = newBrands();
   var names = Object.keys(nb);
   if (names.length === 0) return;
+  // brands.json と同じ書き方（インデント 2・1 ブランド 1 行）。エスケープは JSON.stringify に任せる。
+  // 末尾に追加する前提なので、最後の行にはカンマを付けない（行の区切りにだけ付ける）。
   var lines = names.map(function (name) {
-    var url = nb[name];
-    var quotedName = '"' + name + '":';
-    var padLen = Math.max(1, 22 - quotedName.length);
-    var pad = quotedName;
-    for (var i = 0; i < padLen; i++) pad += ' ';
-    return '    ' + pad + '{"keys": ["\u2605ここに表記ゆれを記入\u2605"], "url": "' + url + '"},';
+    var keys = ["\u2605ここに表記ゆれを記入\u2605"];
+    return '  ' + JSON.stringify(name) + ': {"keys": ' + JSON.stringify(keys)
+      + ', "url": ' + JSON.stringify(nb[name] || "") + '}';
   });
-  document.getElementById("dictText").value = lines.join('\n');
+  document.getElementById("dictText").value = lines.join(',\n');
   document.getElementById("dictBox").classList.remove("hidden");
   document.getElementById("dictCopied").classList.add("hidden");
 }
