@@ -2,7 +2,10 @@ import json
 import html
 import os
 
+from brands import BRANDS_PATH, load_brands
+
 # data.json を読んで index.html を生成する。
+# ブランドの URL と表記ゆれは brands.json を優先する（読めなければ data.json の値を使う）。
 # タブ（チャンネル別/ブランド別）＋検索（候補表示・ひらがなカタカナ吸収）。
 # ブランド別では、ブランドの表記ゆれ（keys。カナ読み含む）も検索・候補の対象にする。
 # さらに overrides.json があれば、自動抽出結果に手動の補正を上書き適用する。
@@ -226,6 +229,18 @@ def load_overrides(path="overrides.json"):
         return []
 
 
+def apply_brands(data, path=BRANDS_PATH):
+    """brands.json の URL と表記ゆれで data.json の brand_urls / brand_keys を置き換える。
+    API を使わずにブランド辞書の変更を反映するため。読めなければ警告して data.json の値のまま続ける。"""
+    try:
+        brands = load_brands(path)
+    except (OSError, ValueError) as e:
+        print(f"  ! {path} の読み込みに失敗（{e}）。data.json のブランド情報で続行します。")
+        return
+    data["brand_urls"] = {b: info["url"] for b, info in brands.items()}
+    data["brand_keys"] = {b: info["keys"] for b, info in brands.items()}
+
+
 def search_attr(code, name, extra_terms=None):
     """行に埋め込む検索対象。コード＋名前（チャンネル名orブランド名）＋追加語（ブランドの表記ゆれ）。"""
     parts = [code, name]
@@ -351,6 +366,9 @@ def build_html(data):
 def main():
     with open("data.json", encoding="utf-8") as f:
         data = json.load(f)
+
+    # ブランド辞書（brands.json）を優先。overrides より先に適用し、overrides の URL 補完を活かす
+    apply_brands(data)
 
     # 手動補正（overrides.json）を適用：自動抽出の結果を上書き
     overrides = load_overrides("overrides.json")
