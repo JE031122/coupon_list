@@ -51,4 +51,6 @@ HTML 生成ロジックだけを変えた場合は `build_site.py` だけを実�
 - コミットメッセージは日本語で書く。
 - `index.html` と `data.json` は自動生成なので直接編集しない（見た目を変えるときは `build_site.py` を直す）。
 - 作業を始める前に `git pull` で最新を取り込む。
+- `git push` の前は必ずユーザーに確認を取る（`git commit` までは確認なしで進めてよい）。
+- このPCでは `python` コマンドが使える。`BRANDS` を編集したら、必ず `python -m py_compile update_coupons.py` で構文チェックを実行する。
 - 変更が終わったら、やったこと・確認できなかったこと・注意点を報告する。
