@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:48",
+  "updated_at": "2026-12-18 09:36",
   "brand_urls": {
     "マイプロテイン": "https://www.myprotein.jp/",
     "VALX": "https://valx.jp/",
@@ -302,17 +302,17 @@
           "code": "naasukevitas",
           "brand": "バイタス",
           "count": 11,
-          "video_url": "https://www.youtube.com/watch?v=iY65S8YPA8U",
+          "video_url": "https://www.youtube.com/watch?v=cv6Bz2Ql-YM",
           "dest": "",
-          "latest_date": "2026-12-15"
+          "latest_date": "2026-12-17"
         },
         {
           "code": "naasuke",
           "brand": "キョクヨー",
           "count": 10,
-          "video_url": "https://www.youtube.com/watch?v=iY65S8YPA8U",
+          "video_url": "https://www.youtube.com/watch?v=cv6Bz2Ql-YM",
           "dest": "https://store.kyokuyo.co.jp/collections/naasuke",
-          "latest_date": "2026-12-15"
+          "latest_date": "2026-12-17"
         },
         {
           "code": "NAASUKE",
@@ -375,7 +375,7 @@
           "brand": "マイプロテイン",
           "count": 3,
           "video_url": "https://www.youtube.com/watch?v=qK-RLOYcWJc",
-          "dest": "https://www.myprotein.jp?affil=awin&utm_content=CreatorIQ+Website&utm_term=&utm_source=AWin_946733&utm_medium=affiliate&utm_campaign=AffiliateWin&sv1=affiliate&sv_campaign_id=946733&awc=10751_1797472069_d1613fd49cbbeaa66914c4630d5514f7",
+          "dest": "https://www.myprotein.jp?affil=awin&utm_content=CreatorIQ+Website&utm_term=&utm_source=AWin_946733&utm_medium=affiliate&utm_campaign=AffiliateWin&sv1=affiliate&sv_campaign_id=946733&awc=10751_1797554115_55e8006d96e5708d7ba985f592897f77",
           "latest_date": "2026-12-09"
         },
         {
@@ -415,7 +415,7 @@
           "brand": "マイプロテイン",
           "count": 10,
           "video_url": "https://www.youtube.com/watch?v=M6uIfPzOY_8",
-          "dest": "https://www.myprotein.jp/p/sports-nutrition/myprotein-clear-whey-protein-white-soda-alt/16329626/?affil=thgppc&thg_ppc_campaign=12269835970&gclid=Cj0KCQjwgr_NBhDFARIsAHiUWr7sZzVIdUoIwrcGFLcAQuZuUTmfyZd1PIJ-iDfXTWdsygGbheVHqDYaAjjqEALw_wcB&affil=awin&utm_content=CreatorIQ+Website&utm_term=&utm_source=AWin_946733&utm_medium=affiliate&utm_campaign=AffiliateWin&sv1=affiliate&sv_campaign_id=946733&awc=10751_1797472073_569c68c3fa5ec37aaf0b770684d39bbc",
+          "dest": "https://www.myprotein.jp/p/sports-nutrition/myprotein-clear-whey-protein-white-soda-alt/16329626/?affil=thgppc&thg_ppc_campaign=12269835970&gclid=Cj0KCQjwgr_NBhDFARIsAHiUWr7sZzVIdUoIwrcGFLcAQuZuUTmfyZd1PIJ-iDfXTWdsygGbheVHqDYaAjjqEALw_wcB&affil=awin&utm_content=CreatorIQ+Website&utm_term=&utm_source=AWin_946733&utm_medium=affiliate&utm_campaign=AffiliateWin&sv1=affiliate&sv_campaign_id=946733&awc=10751_1797554118_b27949513eaa15f365be49b63413073a",
           "latest_date": "2026-12-12"
         },
         {
@@ -488,7 +488,7 @@
         {
           "code": "ARUARU10",
           "brand": "SUPLINX",
-          "count": 3,
+          "count": 2,
           "video_url": "https://www.youtube.com/watch?v=qyA5N77qDb0",
           "dest": "",
           "latest_date": "2026-11-25"
@@ -545,8 +545,8 @@
           "brand": "マイプロテイン",
           "count": 19,
           "video_url": "https://www.youtube.com/watch?v=Y16Jaw-uXOw",
-          "dest": "https://www.myprotein.jp/?affil=awin&utm_content=CreatorIQ+Website&utm_term=&utm_source=AWin_946733&utm_medium=affiliate&utm_campaign=AffiliateWin&sv1=affiliate&sv_campaign_id=946733&awc=10751_1797472102_337899fca95b4ba7b215b9e0fe4a9763",
-          "latest_date": "2026-12-16"
+          "dest": "https://www.myprotein.jp/?affil=awin&utm_content=CreatorIQ+Website&utm_term=&utm_source=AWin_946733&utm_medium=affiliate&utm_campaign=AffiliateWin&sv1=affiliate&sv_campaign_id=946733&awc=10751_1797554145_c8579457bfd83b3a364487397c8207e8",
+          "latest_date": "2026-12-17"
         }
       ]
     },
@@ -621,7 +621,7 @@
         {
           "code": "SGIR",
           "brand": "iHerb",
-          "count": 3,
+          "count": 2,
           "video_url": "https://www.youtube.com/watch?v=ap9iElNgATA",
           "dest": "",
           "latest_date": "2026-11-18"
@@ -640,7 +640,7 @@
         {
           "code": "TESTOSTERONE",
           "brand": "バイタス",
-          "count": 11,
+          "count": 10,
           "video_url": "https://www.youtube.com/watch?v=wuA5JQzkoOo",
           "dest": "https://vitas.fitness/shop?argument=iQeeSDWZ&dmai=YTOGITANI",
           "latest_date": "2026-12-12"
@@ -657,7 +657,7 @@
           "count": 20,
           "video_url": "https://www.youtube.com/watch?v=7gh-fpB8UUw",
           "dest": "https://www.amazon.co.jp/stores/page/D1742841-82DD-4FF1-BB5A-D6D66BD392BB?channel=tsukaken",
-          "latest_date": "2026-12-16"
+          "latest_date": "2026-12-17"
         },
         {
           "code": "DAIKYOUKIN3",
@@ -665,7 +665,7 @@
           "count": 19,
           "video_url": "https://www.youtube.com/watch?v=7gh-fpB8UUw",
           "dest": "https://www.amazon.co.jp/dp/B0CFY3RKRY/ref=cm_sw_r_as_gl_api_gl_i_Q46XCP5P939DCWB6G3Q8?linkCode=ml1&tag=kenta111444-22",
-          "latest_date": "2026-12-16"
+          "latest_date": "2026-12-17"
         }
       ]
     },
@@ -697,7 +697,7 @@
           "brand": null,
           "count": 1,
           "video_url": "https://www.youtube.com/watch?v=ll2FR-1ucCY",
-          "dest": "https://www.amazon.co.jp/Shokz-OpenMove-%E9%AA%A8%E4%BC%9D%E5%B0%8E%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3-bluetooth-%E3%82%AA%E3%83%BC%E3%83%95%E3%82%9A%E3%83%B3%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3/dp/B09H6MY31J?pf_rd_r=ZVE7EFKWADZM3JYXGXTR&pf_rd_p=700c3646-1bd1-4ab6-a807-95949c98ce0b&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&linkCode=sl2&tag=takotako09102-22&linkId=ca8ec1983d11b0fea5751de8dc076a06&ref_=as_li_ss_tl&ascsubtag=srctok-194e87b1f0e870cf&btn_type=ss&btn_ref=srctok-194e87b1f0e870cf",
+          "dest": "https://www.amazon.co.jp/Shokz-OpenMove-%E9%AA%A8%E4%BC%9D%E5%B0%8E%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3-bluetooth-%E3%82%AA%E3%83%BC%E3%83%95%E3%82%9A%E3%83%B3%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3/dp/B09H6MY31J?pf_rd_r=ZVE7EFKWADZM3JYXGXTR&pf_rd_p=700c3646-1bd1-4ab6-a807-95949c98ce0b&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&linkCode=sl2&tag=takotako09102-22&linkId=ca8ec1983d11b0fea5751de8dc076a06&ref_=as_li_ss_tl&ascsubtag=srctok-5e6663abdaa5928d&btn_type=ss&btn_ref=srctok-5e6663abdaa5928d",
           "latest_date": "2026-11-27"
         }
       ]
@@ -715,17 +715,17 @@
           "code": "JUNUJ",
           "brand": null,
           "count": 13,
-          "video_url": "https://www.youtube.com/watch?v=GXLTF6lD_vM",
+          "video_url": "https://www.youtube.com/watch?v=SdU9Ov9sYb4",
           "dest": "https://fantechworld.com/?sca_ref=5631715.USYJiQdsjF",
-          "latest_date": "2026-12-12"
+          "latest_date": "2026-12-17"
         },
         {
           "code": "JuNuJ1010",
           "brand": null,
           "count": 13,
-          "video_url": "https://www.youtube.com/watch?v=GXLTF6lD_vM",
+          "video_url": "https://www.youtube.com/watch?v=SdU9Ov9sYb4",
           "dest": "https://wallhack.com/?dt_id=1253790",
-          "latest_date": "2026-12-12"
+          "latest_date": "2026-12-17"
         }
       ]
     },
@@ -770,24 +770,33 @@
           "code": "GPROU020",
           "brand": null,
           "count": 20,
-          "video_url": "https://www.youtube.com/watch?v=oRHbOEh9bnc",
+          "video_url": "https://www.youtube.com/watch?v=BBW51fYeBsM",
           "dest": "",
-          "latest_date": "2026-12-17"
+          "latest_date": "2026-12-18"
         },
         {
           "code": "HEXGAMING",
           "brand": null,
-          "count": 1,
+          "count": 2,
           "video_url": "https://www.youtube.com/watch?v=oRHbOEh9bnc",
           "dest": "",
-          "latest_date": "2026-12-16"
+          "latest_date": "2026-12-17"
         }
       ]
     },
     {
       "channel": "TIE Ru",
       "subscribers": null,
-      "codes": []
+      "codes": [
+        {
+          "code": "SILVERPALACE1214",
+          "brand": null,
+          "count": 1,
+          "video_url": "https://www.youtube.com/watch?v=CAdXTdxos4g",
+          "dest": "",
+          "latest_date": "2026-12-17"
+        }
+      ]
     },
     {
       "channel": "おやこどんのすけ 【APEX解説】",
@@ -889,7 +898,7 @@
           "brand": null,
           "count": 7,
           "video_url": "https://www.youtube.com/watch?v=e0EgAWKKCDQ",
-          "dest": "https://www.sycom.co.jp/?a8=Vhfv-h6e1maHBK7jyG0dKZTTeHKW0d_qHG0TiKAldlCe1mfj4d0eImpQPdKipi7u3lRdA2fz3hfvss00000014633001",
+          "dest": "https://www.sycom.co.jp/?a8=WQDdiQ7OUbv1SJtkoyM4JVnnO1JhM4Pl1yMn_JHa4afOUbDkA4MVv4t3v4L_2_t9jaK4HwDejQDd6s00000014633001",
           "latest_date": "2026-12-12"
         },
         {
@@ -945,7 +954,7 @@
           "brand": null,
           "count": 1,
           "video_url": "https://www.youtube.com/watch?v=XnWSsDv2rBE",
-          "dest": "https://www.dell.com/ja-jp/shop/laptop-computers/spd/dell14sds14270?gad_source=7&gad_campaignid=15989542747&gacd=9643257-27145352-5785552-326837040-165280423&dgc=af&VEN1=hsXTyf5eZyE-h3H2CsX9QOolgkycbrfkvQ&ranSiteId=hsXTyf5eZyE-h3H2CsX9QOolgkycbrfkvQ&ranMID=2557&dclid=CJrqvbip2ZgDFSQjbwYddUA0Gw",
+          "dest": "https://www.dell.com/ja-jp/shop/laptop-computers/spd/dell14sds14270?gad_source=7&gad_campaignid=15989542747&gacd=9643257-27145352-5785552-326837040-165280423&dgc=af&VEN1=hsXTyf5eZyE-eow6BRBj3gEg41RHeyFkSg&ranSiteId=hsXTyf5eZyE-eow6BRBj3gEg41RHeyFkSg&ranMID=2557&dclid=CObD_4jb25gDFS2FigcdLE8vnA",
           "latest_date": "2026-12-09"
         },
         {
@@ -990,6 +999,14 @@
       "channel": "水埜アテルイ",
       "subscribers": null,
       "codes": [
+        {
+          "code": "10AAAPPP",
+          "brand": null,
+          "count": 1,
+          "video_url": "https://www.youtube.com/watch?v=c_6DqlSPrkU",
+          "dest": "https://jp.ktcplay.com/products/27-2k-360hz-gaming-monitor?utm_campaign=27M1Plus&utm_medium=%E6%B0%B4%E5%9F%9C%E3%82%A2%E3%83%86%E3%83%AB%E3%82%A4&utm_source=Youtube",
+          "latest_date": "2026-12-17"
+        },
         {
           "code": "ATERUI",
           "brand": null,
